@@ -3,5 +3,7 @@ name: "humanos"
 author: "HunterTheCraft-OFICIAL"
 main: "humanos.HumanosMod"
 description: "Unidades humanas articuladas em vista top-down 90 graus, montadas por camadas. Primeira unidade: a Mulher."
-version: 0.1
+version: 0.1.0
 minGameVersion: 160
+
+java: true
