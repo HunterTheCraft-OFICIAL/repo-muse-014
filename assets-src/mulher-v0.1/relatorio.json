@@ -1,0 +1,62 @@
+{
+  "parada": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.445,
+    "profundidade_z_m": 0.356,
+    "altura_y_m": 1.75
+  },
+  "mirando": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.44,
+    "profundidade_z_m": 0.664,
+    "altura_y_m": 1.75
+  },
+  "bracos-frente": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.44,
+    "profundidade_z_m": 0.667,
+    "altura_y_m": 1.75
+  },
+  "carregando": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.451,
+    "profundidade_z_m": 0.561,
+    "altura_y_m": 1.75
+  },
+  "andando-a": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.575,
+    "profundidade_z_m": 0.867,
+    "altura_y_m": 1.698
+  },
+  "andando-b": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.557,
+    "profundidade_z_m": 0.866,
+    "altura_y_m": 1.691
+  },
+  "agachada": {
+    "extent_m": 1.4,
+    "largura_x_m": 1.001,
+    "profundidade_z_m": 0.592,
+    "altura_y_m": 1.262
+  },
+  "sentada": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.57,
+    "profundidade_z_m": 0.629,
+    "altura_y_m": 1.47
+  },
+  "pernas-cruzadas": {
+    "extent_m": 1.4,
+    "largura_x_m": 0.769,
+    "profundidade_z_m": 0.574,
+    "altura_y_m": 1.124
+  },
+  "caida": {
+    "extent_m": 2.1,
+    "largura_x_m": 0.445,
+    "profundidade_z_m": 1.75,
+    "altura_y_m": 0.356
+  }
+}
