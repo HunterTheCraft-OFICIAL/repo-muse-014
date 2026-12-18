@@ -19,8 +19,11 @@ com assets básicos em camadas gerados do modelo feminino rigado atual
 - `tools/gerar_assets_mulher.py` — gera tudo de novo do material atual.
 - `poses-realistas/` — folhas de referência aprovadas, sem alteração.
 
-Build: JDK 17 + `./gradlew jar` gera o jar de desktop em `build/libs/`
-(Android precisa do SDK/`deploy`, como no template oficial).
+Build: JDK 17 + `./gradlew jar` gera o jar de desktop em `build/libs/`;
+`./gradlew deploy` (com SDK Android) gera o jar combinado desktop+Android.
+Em 2026-12-18 o `build/libs/humanos.jar` combinado foi gerado com d8
+(min-api 21, `classes.dex` com as classes do mod e a stdlib do Kotlin,
+21 sprites, `java: true` no `mod.hjson`), ainda sem teste dentro do jogo.
 Em 2026-12-18 o código **compilou** contra o `dependencies.jar` oficial
 v160.3 (kotlinc 2.3.20, alvo JVM 1.8) e o jar de desktop foi empacotado;
 o daemon do Gradle não subiu nesta máquina, então a compilação foi manual
@@ -79,8 +82,9 @@ não é para refazer o resto. O que já está aprovado fica como está.
 
 ## Decisões pendentes
 
-- Como a unidade é produzida (fábrica existente, fábrica própria, sandbox).
-  Por enquanto ela existe no conteúdo e pode ser spawnada no sandbox.
+- Como a unidade é produzida na sobrevivência (fábrica existente ou
+  própria). No criativo/sandbox já tem o **Spawnador de Humanos**
+  (bloco 2×2, só sandbox): spawna uma Mulher a cada 5 s, até 20 vivas.
 - Sistema próprio de acessórios equipáveis (hoje a troca é automática
   pela ação) e outros acessórios além de ferramenta/caixa/arma-curta.
 - Estados em jogo para agachada/sentada/cruzadas/caída (assets prontos).
